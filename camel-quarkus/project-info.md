@@ -8,10 +8,10 @@ This rule file contains project-specific metadata used by OSS Helper commands. C
 - **Issue tracker URL:** `https://github.com/apache/camel-quarkus/issues`
 - **Issue ID format:** numeric
 - **SonarCloud component key:** _(none)_
-- **Documentation URL:** _(none)_
+- **Documentation URL:** `https://camel.apache.org/camel-quarkus/latest/`
 - **Related repositories:**
   - `apache/camel` - Apache Camel core
 - **Create-issue supported:** yes
 
 ## Version
-9cff91b315de9587ebd2f353d255dd837190061c
+f99e802d74955a19a236a16fd6ad0968fb9077a1

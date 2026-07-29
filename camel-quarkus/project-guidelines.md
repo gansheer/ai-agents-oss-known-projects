@@ -7,7 +7,7 @@ This rule file contains branching, commit, PR, and task-finding conventions for 
 - **Bugfix branch:** `bugfix/<ISSUE_NUMBER>`
 - **Quick-fix branch:** `quick-fix/<short-slug>`
 - **SonarCloud branch:** _(not configured)_
-- **Commit format (fix):** `Fix #<ISSUE_NUMBER>: <brief description>`
+- **Commit format (fix):** `Fixes #<ISSUE_NUMBER>. <brief description>`
 - **Commit format (quick-fix):** `chore: <brief description>`
 - **CI-issue branch:** `ci-issue/<short-slug>`
 - **Commit format (ci-issue):** `ci: <brief description>`
@@ -19,4 +19,4 @@ This rule file contains branching, commit, PR, and task-finding conventions for 
 - **Scope-too-large redirect:** `/oss-create-issue`
 
 ## Version
-9cff91b315de9587ebd2f353d255dd837190061c
+f99e802d74955a19a236a16fd6ad0968fb9077a1

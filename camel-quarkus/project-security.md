@@ -35,4 +35,4 @@ End-to-end process. The OSS Helper command that assists each step is named in br
 For a CVE in a third-party dependency (rather than in Camel Quarkus's own code), use [`/oss-analyze-third-party-cve`] to decide exposure and whether a dependency bump or a documented "not affected" note is the right outcome.
 
 ## Version
-9cff91b315de9587ebd2f353d255dd837190061c
+f99e802d74955a19a236a16fd6ad0968fb9077a1
